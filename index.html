@@ -7,6 +7,7 @@
 <meta property="og:title" content="Georgi Minev">
 <meta property="og:description" content="Media researcher and media manager. Assistant Professor at UNWE, Sofia, and Editor-in-Chief of Money.bg.">
 <meta property="og:type" content="profile">
+<meta property="og:image" content="book-cover.jpg">
 <meta name="description" content="Georgi Minev, media researcher and media manager. Assistant Professor at the University of National and World Economy (UNWE), Sofia. Research on business journalism, media economics, platforms and media literacy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -121,6 +122,27 @@
     @media (max-width: 520px) {
     .photo { width: 140px; height: 140px; }
     .row { grid-template-columns: 1fr; gap: 0; }
+  }
+
+  .links a.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 500; }
+  .links a.primary:hover { background: var(--accent); opacity: .88; }
+
+  .book { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 560px) { .book { grid-template-columns: 1fr; } .book .cover-link { max-width: 200px; } }
+  .cover-link { display: block; }
+  /* book-cover.jpg is the full wraparound cover; this frame shows only the front panel (right side). */
+  .cover {
+    display: block; width: 100%; aspect-ratio: 1113 / 1596;
+    object-fit: cover; object-position: 100% 50%;
+    border-radius: 3px; border: 1px solid var(--line);
+    box-shadow: 0 6px 18px rgba(0,0,0,.14);
+  }
+  .book .stage { margin-bottom: 8px; }
+  .book h3 { font-family: "Source Serif 4", Georgia, serif; font-size: 24px; line-height: 1.25; margin: 0 0 4px; }
+  .book .subtitle { color: var(--muted); margin: 0 0 14px; }
+  .book .meta { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
+  .book ol { margin: 0 0 16px; padding-left: 20px; font-size: 15px; }
+  .book ol li { margin-bottom: 4px; }
 
   .skip { position: absolute; left: -9999px; top: 8px; background: var(--accent); color: var(--bg); padding: 6px 12px; border-radius: 6px; z-index: 20; }
   .skip:focus { left: 16px; }
@@ -140,6 +162,7 @@
 <nav aria-label="Sections">
   <div class="wrap">
     <a href="#about">About</a>
+    <a href="#book">Book</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
     <a href="#teaching">Teaching</a>
@@ -160,6 +183,7 @@
         <p class="tagline">Media researcher and media manager</p>
         <p class="role">Assistant Professor, University of National and World Economy (UNWE), Sofia<br>Editor-in-Chief, Money.bg</p>
         <div class="links">
+          <a class="primary" href="#book">New book</a>
           <a class="js-mail" href="#contact">Email</a>
           <a href="cv.pdf">CV (PDF)</a>
           <a href="https://scholar.google.com/citations?user=ud_H9RwAAAAJ&amp;hl=en">Google Scholar</a>
@@ -183,7 +207,33 @@
     <p>My department holds the UNESCO Chair on Media and Information Literacy and Cultural Policies for Sustainable Development, which shapes my interest in how audiences learn to evaluate what they read.</p>
     <div class="highlights">
       <div class="hl"><span class="label">Latest article</span><p><a href="https://doi.org/10.46324/PMP2503337">Zero-clicks as a new paradigm in the media environment</a>, <em>Postmodernism Problems</em>, 2025</p></div>
-      <div class="hl"><span class="label">Forthcoming book</span><p><a href="#book"><em>Economic Journalism: Past and Perspectives</em></a>, UNWE Press</p></div>
+      <div class="hl"><span class="label">New book</span><p><a href="#book"><em>Economic Journalism: Past and Prospects</em></a>, UNWE Press, 2026</p></div>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>Book</h2>
+    <div class="book">
+      <a class="cover-link" href="Economic-Journalism-book.pdf"><img class="cover" src="book-cover.jpg" alt="Front cover of Economic Journalism: Past and Prospects by Georgi Minev"></a>
+      <div>
+        <span class="stage">New · 2026</span>
+        <h3>Economic Journalism: Past and Prospects</h3>
+        <p class="subtitle"><em>Икономическа журналистика: минало и перспективи</em></p>
+        <p>The monograph traces how economic and business journalism developed and how they are changing in a convergent media environment. It follows economic news from the commercial bulletins and private information networks of fifteenth- and sixteenth-century European trading cities to the specialised financial press, and proposes a periodisation of economic journalism in Bulgaria from the National Revival, through the post-Liberation press and the socialist period, to the transition after 1989, with comparisons to Europe, the United States and Germany.</p>
+        <p>The book separates economic journalism (public finances, macroeconomics, labour markets, regulation) from business journalism (companies, markets, entrepreneurship, investment) and treats the line between them as analytical rather than fixed. It draws on expert assessments from seven business media executives in Bulgaria, an in-depth interview with a long-serving economic journalist and two case studies of digital transformation: the German business daily Handelsblatt and the digital-born Money.bg in 2014–2020. It develops a competency profile of the digital business journalist and argues that sustainable models combine advertising, paid content, events, e-commerce and related services, and that owned audience channels matter most in a small-language market.</p>
+        <ol>
+          <li>Historical development and conceptual boundaries of economic and business journalism</li>
+          <li>Business journalism in a convergent media environment</li>
+          <li>Digital formats, technologies and media business models, with Handelsblatt as a case study</li>
+          <li>Expert assessments and the case of Money.bg</li>
+        </ol>
+        <div class="keywords"><span>economic journalism</span><span>business journalism</span><span>digital journalism</span><span>media convergence</span><span>media business models</span><span>history of economic journalism in Bulgaria</span><span>journalistic competencies</span></div>
+        <p class="meta">Sofia: UNWE Press, 2026 · 230 pp. · In Bulgarian · Based on my 2021 doctoral dissertation, covering developments up to the end of 2020 · ISBN 978-619-06-0069-5 (print), 978-619-06-0081-7 (PDF)</p>
+        <div class="links">
+          <a class="primary" href="Economic-Journalism-book.pdf">Read the book (PDF)</a>
+          <!-- <a href="CEEOL-LINK-HERE">View on CEEOL</a> -->
+        </div>
+      </div>
     </div>
   </section>
 
@@ -195,13 +245,6 @@
       <div class="strand"><strong>Business and economic journalism</strong><span>The history, forms and digital transformation of business journalism, and how it is changing in a platform-based environment.</span></div>
       <div class="strand"><strong>Media and financial literacy</strong><span>How audiences evaluate media content and economic information, and how media, information and financial literacy can be taught.</span></div>
       <div class="strand"><strong>International journalism</strong><span>How global news brands, international news flows and platforms shape national journalism, seen from a small media market such as Bulgaria.</span></div>
-    </div>
-    <h3 id="book">Forthcoming book</h3>
-    <div class="project">
-      <span class="stage">UNWE Press, forthcoming</span>
-      <h4>Economic Journalism: Past and Perspectives</h4>
-      <p>The monograph builds on my doctoral research on business journalism in a convergent media environment. It draws a clear line between economic and business journalism, traces the history of economic journalism in Bulgaria through its successive stages and follows how digital forms, technologies and platforms have changed the way business news is produced, distributed and paid for.</p>
-      <p>The book is written in Bulgarian, with students and young journalists in mind. No new textbook on the subject has appeared in Bulgarian for about ten years, and the book will serve as a core resource for my course Media and Business.</p>
     </div>
     <h3>Current projects</h3>
     <div class="project">
@@ -236,7 +279,7 @@
 
     <h3>Books</h3>
     <ul class="pubs">
-      <li class="selected"><span class="me">Minev, G.</span> (forthcoming). <em>Economic Journalism: Past and Perspectives</em> [Monograph] <span class="lang">[in Bulgarian]</span>. Sofia: UNWE Press.</li>
+      <li class="selected"><span class="me">Minev, G.</span> (2026). <em>Economic Journalism: Past and Prospects</em> [Monograph]. Sofia: UNWE Press. ISBN 978-619-06-0069-5. <a href="Economic-Journalism-book.pdf">PDF</a> <span class="lang">[in Bulgarian]</span></li>
       <li>Tsankova, S., Angova, S., Nikolova, M., Valchanov, I., Valkov, I., <span class="me">Minev, G.</span>, &amp; Osikovski, M. (2022). <em>Media literacy</em> [Collective monograph]. Sofia: UNWE Press. <span class="lang">[in Bulgarian]</span></li>
       <li>Angova, S., Tsankova, S., Osikovski, M., Nikolova, M., Valchanov, I., Kolarova, M., … <span class="me">Minev, G.</span>, &amp; Dimitrova, A. (2019). <em>Mapping digital media content: Practices for creating a new media narrative</em> [Collective monograph]. Sofia: UNWE Press. <span class="lang">[in Bulgarian]</span></li>
     </ul>
@@ -340,7 +383,7 @@
 </div>
 
 <footer>
-  <div class="wrap">Last updated: November 2026</div>
+  <div class="wrap">Last updated: December 2026</div>
 </footer>
 
 <script>
@@ -352,6 +395,9 @@
       if (a.dataset.show) a.textContent = addr;
     });
   })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Book","name":"Икономическа журналистика: минало и перспективи","alternateName":"Economic Journalism: Past and Prospects","author":{"@type":"Person","name":"Georgi Minev"},"publisher":{"@type":"Organization","name":"UNWE Press"},"datePublished":"2026","numberOfPages":230,"inLanguage":"bg","isbn":"9786190600695","image":"book-cover.jpg"}
 </script>
 </body>
 </html>
